@@ -1,0 +1,7 @@
+AMERICAN PRESCHOOL — PROPRIETARY APPLICATION DISTRIBUTION
+
+American Preschool application materials remain proprietary to their respective rights holders. No open-source license is granted by making distribution assets publicly downloadable.
+Use is subject to the applicable authorization and license terms provided by the rights holder. No new right to redistribute, modify or sublicense the application is granted by this notice.
+Third-party components retain their own licenses; applicable third-party notices must accompany approved distribution packages.
+Public availability does not authorize access to school systems or records. No school records, private keys, credentials or confidential curriculum source documents belong in this repository.
+This notice is not a replacement for the application's applicable license terms.
